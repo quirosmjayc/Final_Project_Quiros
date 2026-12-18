@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | StudyCorner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">StudyCorner</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="account.html">Sign In</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link active">
+                My Cart (<span id="cartCount">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <p class="eyebrow">YOUR SHOPPING BAG</p>
+            <h2>Shopping Cart</h2>
+
+            <div class="cart-container">
+
+                <div id="cartItems">
+                    <!-- JavaScript displays cart products here -->
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Total Items:</span>
+                        <span id="totalItems">0</span>
+                    </div>
+
+                    <div class="summary-row total-row">
+                        <span>Total Amount:</span>
+                        <span id="totalAmount">₱0.00</span>
+                    </div>
+
+                    <a href="billing.html" id="checkoutBtn" class="btn checkout-btn">
+                        Proceed to Checkout
+                    </a>
+
+                    <a href="products.html" class="continue-link">
+                        Continue Shopping
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2>StudyCorner</h2>
+            <p>Your everyday partner in learning.</p>
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> StudyCorner. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory and Media | StudyCorner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">StudyCorner</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="media.html" class="active">Media</a>
+            <a href="account.html">Sign In</a>
+        </div>
+
+        <a href="cart.html" class="cart-link">My Cart</a>
+    </nav>
+
+    <main class="section">
+
+        <div class="about-hero">
+            <h1>Our Inventory</h1>
+            <p>Explore our available school supplies and products.</p>
+        </div>
+
+        <section class="media-section">
+            <h2>Product Inventory</h2>
+            <p>Here is a list of some of the products available at StudyCorner.</p>
+
+            <div class="table-container">
+                <table class="inventory-table">
+                    <thead>
+                        <tr>
+                            <th>Product ID</th>
+                            <th>Product Name</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>SC001</td>
+                            <td>Notebook</td>
+                            <td>Paper Supplies</td>
+                            <td>₱65.00</td>
+                            <td>Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>SC002</td>
+                            <td>Ballpoint Pen</td>
+                            <td>Writing Supplies</td>
+                            <td>₱35.00</td>
+                            <td>Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>SC003</td>
+                            <td>Highlighter</td>
+                            <td>Writing Supplies</td>
+                            <td>₱50.00</td>
+                            <td>Available</td>
+                        </tr>
+
+                        <tr>
+                            <td>SC004</td>
+                            <td>Pencil Case</td>
+                            <td>School Accessories</td>
+                            <td>₱90.00</td>
+                            <td>Available</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="media-section">
+            <h2>Discover StudyCorner</h2>
+
+            <p>
+                Explore our collection of essential stationery products
+                designed to make studying easier and more enjoyable.
+            </p>
+
+            <div class="video-container">
+                <video controls width="100%">
+                    <source src="videos/stationery-promo.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </div>
+
+            <p class="video-caption">
+                StudyCorner — Your everyday school essentials in one place.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>StudyCorner</h3>
+            <p>Your everyday school essentials in one place.</p>
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> StudyCorner. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

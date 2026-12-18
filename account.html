@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | StudyCorner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">StudyCorner</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="media.html">Media</a>
+            </div>
+
+            <a href="cart.html" class="cart-link">My Cart</a>
+        </nav>
+    </header>
+
+    <main class="account-container">
+
+        <h1>My Account</h1>
+        <p>Sign in to your StudyCorner account.</p>
+
+        <form id="accountForm">
+
+            <label for="accountName">Full Name</label>
+            <input
+                type="text"
+                id="accountName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="accountEmail">Email Address</label>
+            <input
+                type="email"
+                id="accountEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit" class="btn">
+                Sign In
+            </button>
+
+        </form>
+
+        <div id="accountStatus" style="display: none;">
+            <h2>Welcome!</h2>
+            <p id="welcomeMessage"></p>
+            <button id="logoutBtn" class="btn">
+                Sign Out
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> StudyCorner.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
